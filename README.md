@@ -90,6 +90,7 @@ Amazon 跨境卖家的痛点：
 > ASIN/卖家/品牌追踪、竞品 Listing 解构、价格/库存动态监控。
 
 * [amazon-competitor-monitor](https://github.com/WaytoAIC/amazon-competitor-monitor) — Amazon 竞品监控 Skill，含 ASIN / seller / brand 追踪 🆓 _By [@WaytoAIC](https://github.com/WaytoAIC)_
+* [asin-mcp](https://github.com/asindotdev/asin-mcp) — Asin 官方 MCP，追踪 11 个 Amazon 站点竞品 ASIN 的价格、库存与卖家，降价邮件提醒 💎🆕 _By [@asindotdev](https://github.com/asindotdev)_
 
 ### <a id="listing-content"></a>📝 Listing 与内容
 
