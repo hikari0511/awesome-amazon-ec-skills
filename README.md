@@ -105,6 +105,7 @@ Amazon 跨境卖家的痛点：
 > 主图、详情图、A+ 模块图、短视频脚本、品牌 banner。
 
 * [ecom-details-image](https://github.com/liangdabiao/ecom-details-image) — 跨境电商视觉创作 Skill，25 个案例覆盖主图/场景图/详情图/平铺图，配 GPT-Image-2 API 提示词一键生图 💎🆕 _By [@liangdabiao](https://github.com/liangdabiao)_
+* [pixgt-skills](https://github.com/pixgt-ai/pixgt-skills) — Amazon 商品主图/卖点图/场景图/视频批量生成 Skill 与零依赖 CLI 💎🆕 _By [@pixgt-ai](https://github.com/pixgt-ai)_
 
 ### <a id="analytics-bi"></a>📊 数据分析与 BI
 
