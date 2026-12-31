@@ -144,6 +144,7 @@ _暂无合格收录。**此分类目前开源生态稀缺**——欢迎贡献：
 * [brightdata-mcp](https://github.com/luminati-io/brightdata-mcp) — Bright Data MCP，60+ 站点结构化抓取，反爬强 💎⭐ _By [@luminati-io](https://github.com/luminati-io)_
 * [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) — Tavily 网搜 MCP，Amazon 选品调研做行业/趋势快搜 💎⭐ _By [@tavily-ai](https://github.com/tavily-ai)_
 * [actors-mcp-server](https://github.com/apify/actors-mcp-server) — Apify Actor 商店 MCP，含 Amazon Scraper 等 5000+ 爬虫 💎⭐ _By [@apify](https://github.com/apify)_
+* [WareRushAI MCP](https://warerushai.com/guide/developers/mcp-connector) — 欧洲多仓采购与 AI 补货预测官方远程 MCP，支持 Amazon EU 站点供应商 PO 自动协同与安全库存预警 💎 _By [WareRushAI](https://warerushai.com)_
 * [BSC-Amazon-OPC-Agent-OS](https://github.com/luotwo/BSC-Amazon-OPC-Agent-OS) — BSC OPC Agent OS V2.0 — Amazon 产品运营综合 AI 工作台 🆓 _By [@luotwo](https://github.com/luotwo)_
 * [zach-seller-skill-creator](https://github.com/zach22-1999/amazon-skills/tree/main/skills/zach-seller-skill-creator) — 亚马逊卖家专用 skill 创建器，含 6 问准入闸 🆓 _By [@zach22-1999](https://github.com/zach22-1999)_
 * [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — Anthropic 官方 Skill 创建器，输出规范 SKILL.md 🆓🅐 _By [@anthropics](https://github.com/anthropics)_
